@@ -41,7 +41,7 @@ Web developer focused on building responsive, modern, and scalable web applicati
 
 ## WakaTime Stats
 <!--START_SECTION:waka-->
-waka_241bcbcc-709a-4797-bfc1-894233b9bef0
+
 ```txt
 Image (svg)   30 mins               █████████████████████████   99.61 %
 JavaScript    0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
