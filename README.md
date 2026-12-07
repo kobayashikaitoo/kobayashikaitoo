@@ -36,9 +36,9 @@ Web developer focused on building responsive, modern, and scalable web applicati
 </p>
 
 ## GitHub Stats
-![](https://github-readme-stats-sigma-five.vercel.app/api?username=kobayashikaitoo&show_icons=true&theme=radical)
-![](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kobayashikaitoo&layout=compact&theme=dracula)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kobayashikaitoo&show_icons=true&theme=radical)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kobayashikaitoo&layout=compact)
 ## WakaTime Stats
 <!--START_SECTION:waka-->
 
