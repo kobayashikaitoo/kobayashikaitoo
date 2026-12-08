@@ -1,16 +1,21 @@
 name: Waka Readme
 
 on:
-  schedule:
-    - cron: "0 */6 * * *"
   workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"   # tiap hari 00:00 UTC (08:00 WITA)
+
+permissions:
+  contents: write
 
 jobs:
   update-readme:
-    name: Update README with WakaTime stats
+    name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
       - uses: athul/waka-readme@master
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_API_KEY: ${{ waka_50ac86c6-2c49-4a94-b4fc-895a169b6ec3 }}
+          TIME_RANGE: last_30_days
+          SHOW_TOTAL: true
