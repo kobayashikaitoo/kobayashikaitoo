@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="880" height="230" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">Friederik Ferdinand (kobayashikaitoo) GitHub Profile Banner</title>
+  <desc id="hero-dark-desc">Profile banner for Friederik Ferdinand in Manado, Indonesia focusing on web development, full stack software engineering, and AI.</desc>
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+    .pulse-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ringPulse 2s ease-out infinite;
+    }
+    .typing-cursor {
+      animation: cursorBlink 1.05s step-end infinite;
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(0.88); }
+    }
+    @keyframes ringPulse {
+      0% { opacity: 0.6; transform: scale(1); }
+      70%, 100% { opacity: 0; transform: scale(2.4); }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .typing-cursor { animation: none; }
+      .pulse-ring { opacity: 0; }
+    }
+  </style>
+
+  <!-- Matte outer card surface (no glossy gradient, no dot grid) -->
+  <rect x="0.5" y="0.5" width="879" height="229" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Right column backdrop and vertical divider -->
+  <path d="M 530 1 L 867.5 1 A 11.5 11.5 0 0 1 879 12.5 L 879 217.5 A 11.5 11.5 0 0 1 867.5 229 L 530 229 Z" fill="#12171f" />
+  <line x1="530" y1="1" x2="530" y2="229" stroke="#30363d" stroke-width="1" />
+
+  <!-- Left column: location pill with pulsing green dot -->
+  <rect x="44" y="34" width="234" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <circle class="pulse-ring" cx="60" cy="48" r="4" fill="#3fb950" />
+  <circle class="pulse-dot" cx="60" cy="48" r="4" fill="#3fb950" />
+  <text x="73" y="52" class="mono" font-size="11.5" font-weight="500" letter-spacing="0.4" fill="#c9d1d9">KOBAYASHIKAITOO · MANADO, ID</text>
+
+  <!-- Primary display name -->
+  <text x="44" y="106" class="sans" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">Friederik Ferdinand</text>
+
+  <!-- Role tagline with single blue accent on primary role -->
+  <text x="44" y="136" class="sans" font-size="14" font-weight="600">
+    <tspan fill="#58a6ff">Web Developer</tspan>
+    <tspan fill="#6e7681"> · </tspan>
+    <tspan fill="#c9d1d9">Full Stack Software Engineer</tspan>
+    <tspan fill="#6e7681"> · </tspan>
+    <tspan fill="#c9d1d9">AI</tspan>
+  </text>
+
+  <!-- Short factual bio -->
+  <text x="44" y="170" class="sans" font-size="13.5" font-weight="400" fill="#9198a1">Building web applications across frontend interfaces,</text>
+  <text x="44" y="191" class="sans" font-size="13.5" font-weight="400" fill="#9198a1">backend services, REST APIs, and AI projects.</text>
+
+  <!-- Right column: matte coding panel with typing cursor -->
+  <rect x="559" y="32" width="292" height="166" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <line x1="559" y1="58" x2="851" y2="58" stroke="#30363d" stroke-width="1" />
+
+  <!-- Subtle window dots -->
+  <circle cx="577" cy="45" r="4" fill="#484f58" />
+  <circle cx="591" cy="45" r="4" fill="#484f58" />
+  <circle cx="605" cy="45" r="4" fill="#484f58" />
+  <text x="837" y="49" text-anchor="end" class="mono" font-size="11.5" fill="#8b949e">ferdi.config.ts</text>
+
+  <!-- Code block -->
+  <text x="577" y="82" class="mono" font-size="11.5">
+    <tspan fill="#ff7b72">const</tspan>
+    <tspan fill="#d2a8ff"> ferdi</tspan>
+    <tspan fill="#e6edf3"> = {</tspan>
+  </text>
+  <text x="591" y="104" class="mono" font-size="11.5">
+    <tspan fill="#c9d1d9">focus: </tspan>
+    <tspan fill="#a5d6ff">"Web &amp; AI"</tspan>
+    <tspan fill="#8b949e">,</tspan>
+  </text>
+  <text x="591" y="126" class="mono" font-size="11.5">
+    <tspan fill="#c9d1d9">stack: </tspan>
+    <tspan fill="#a5d6ff">"TS · Next · Laravel"</tspan>
+    <tspan fill="#8b949e">,</tspan>
+  </text>
+  <text x="591" y="148" class="mono" font-size="11.5">
+    <tspan fill="#c9d1d9">os: </tspan>
+    <tspan fill="#a5d6ff">"Arch Linux"</tspan>
+    <tspan fill="#8b949e">,</tspan>
+  </text>
+  <text x="591" y="170" class="mono" font-size="11">
+    <tspan fill="#c9d1d9">motto: </tspan>
+    <tspan fill="#7ee787">"Understand before you ship."</tspan>
+  </text>
+  <text x="577" y="188" class="mono" font-size="11.5" fill="#e6edf3">};</text>
+  <rect class="typing-cursor" x="595" y="177" width="6.5" height="13" rx="1" fill="#58a6ff" />
+</svg>
