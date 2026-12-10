@@ -25,12 +25,12 @@ jobs:
           node-version: 20
 
       # GH_TOKEN (Personal Access Token) is optional for private contributions.
-      # WAKATIME_API_KEY is optional to generate WakaTime 30-day SVG cards.
+      # WakaTime stats are fetched from the public profile endpoint via WAKATIME_USERNAME.
       - name: Generate stats, streak, activity, and WakaTime SVGs
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_USERNAME: KobayashiKaito
           OUT_DIR: dist
         run: node scripts/generate-stats.mjs
 

@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const GITHUB_GRAPHQL_URL = "https://api.github.com/graphql";
-const WAKATIME_STATS_URL = "https://wakatime.com/api/v1/users/current/stats/last_30_days";
+const WAKATIME_PUBLIC_STATS_BASE = "https://wakatime.com/api/v1/users";
 
 const THEMES = {
   dark: {
@@ -543,12 +543,11 @@ export function renderActivitySvg(weeks, username, mode) {
 `;
 }
 
-export async function fetchWakaTimeStats(apiKey) {
-  const encoded = Buffer.from(apiKey).toString("base64");
-  const response = await fetch(WAKATIME_STATS_URL, {
+export async function fetchWakaTimeStats(wakatimeUsername) {
+  const url = `${WAKATIME_PUBLIC_STATS_BASE}/${encodeURIComponent(wakatimeUsername)}/stats`;
+  const response = await fetch(url, {
     method: "GET",
     headers: {
-      Authorization: `Basic ${encoded}`,
       "User-Agent": "kobayashikaitoo-profile-stats-generator",
     },
   });
@@ -576,10 +575,11 @@ export function renderWakaTimeSvg(wakaData, mode) {
   const totalText = wakaData.human_readable_total || "0 mins";
   const dailyAvgText = wakaData.human_readable_daily_average || "0 mins";
   const username = wakaData.username || "KobayashiKaito";
+  const rangeLabel = (wakaData.human_readable_range || "all time").toUpperCase();
   const topEditor = wakaData.editors?.[0]?.name || null;
   const topOs = wakaData.operating_systems?.[0]?.name || null;
   const envParts = [topEditor, topOs].filter(Boolean);
-  const envSummary = envParts.length > 0 ? envParts.join(" · ") : "Last 30 days";
+  const envSummary = envParts.length > 0 ? envParts.join(" · ") : (wakaData.human_readable_range || "Public profile");
 
   const languages = (wakaData.languages || [])
     .filter((l) => l?.name && Number(l.percent) > 0)
@@ -590,7 +590,7 @@ export function renderWakaTimeSvg(wakaData, mode) {
 
   let langRows = "";
   if (languages.length === 0) {
-    langRows = `<text x="352" y="114" class="sans" font-size="12.5" fill="${t.muted}">No coding activity recorded in the last 30 days</text>`;
+    langRows = `<text x="352" y="114" class="sans" font-size="12.5" fill="${t.muted}">No coding activity recorded</text>`;
   } else {
     langRows = languages
       .map((lang, idx) => {
@@ -615,7 +615,7 @@ export function renderWakaTimeSvg(wakaData, mode) {
   }
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-labelledby="waka-${mode}-title">
-  <title id="waka-${mode}-title">WakaTime 30-Day Coding Stats for ${escapeXml(username)}</title>
+  <title id="waka-${mode}-title">WakaTime Coding Stats for ${escapeXml(username)}</title>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
@@ -626,7 +626,7 @@ export function renderWakaTimeSvg(wakaData, mode) {
   <line x1="324" y1="1" x2="324" y2="209" stroke="${t.border}" stroke-width="1" />
 
   <!-- Left summary column -->
-  <text x="32" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="${t.muted}">WAKATIME · 30 DAYS</text>
+  <text x="32" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="${t.muted}">WAKATIME · ${escapeXml(rangeLabel)}</text>
   <line x1="32" y1="50" x2="296" y2="50" stroke="${t.gridLine}" stroke-width="1" />
 
   <text x="32" y="88" class="sans" font-size="24" font-weight="700" fill="${t.accent}">${escapeXml(totalText)}</text>
@@ -646,7 +646,7 @@ export function renderWakaTimeSvg(wakaData, mode) {
 `;
 }
 
-export async function generateAllSvgs({ username, token, wakatimeApiKey, outDir }) {
+export async function generateAllSvgs({ username, token, wakatimeUsername, outDir }) {
   if (!username || !username.trim()) {
     throw new Error("Missing required environment variable: GITHUB_USERNAME");
   }
@@ -710,14 +710,14 @@ export async function generateAllSvgs({ username, token, wakatimeApiKey, outDir 
     ["activity-light.svg", renderActivitySvg(recentWeeks, user.login, "light")],
   ];
 
-  if (wakatimeApiKey && wakatimeApiKey.trim()) {
-    const wakaData = await fetchWakaTimeStats(wakatimeApiKey.trim());
+  if (wakatimeUsername && wakatimeUsername.trim()) {
+    const wakaData = await fetchWakaTimeStats(wakatimeUsername.trim());
     outputs.push(
       ["wakatime-dark.svg", renderWakaTimeSvg(wakaData, "dark")],
       ["wakatime-light.svg", renderWakaTimeSvg(wakaData, "light")]
     );
   } else {
-    console.log("[generate-stats] WAKATIME_API_KEY not set; skipping wakatime SVGs.");
+    console.log("[generate-stats] WAKATIME_USERNAME not set; skipping wakatime SVGs.");
   }
 
   await mkdir(outDir, { recursive: true });
@@ -731,11 +731,11 @@ export async function generateAllSvgs({ username, token, wakatimeApiKey, outDir 
 async function main() {
   const username = process.env.GITHUB_USERNAME || "kobayashikaitoo";
   const token = process.env.GITHUB_TOKEN;
-  const wakatimeApiKey = process.env.WAKATIME_API_KEY;
+  const wakatimeUsername = process.env.WAKATIME_USERNAME || "KobayashiKaito";
   const outDir = process.env.OUT_DIR || "dist";
 
   try {
-    const written = await generateAllSvgs({ username, token, wakatimeApiKey, outDir });
+    const written = await generateAllSvgs({ username, token, wakatimeUsername, outDir });
     console.log(`Generated ${written.length} SVG files in ${outDir}:`);
     for (const file of written) {
       console.log(` - ${file}`);
