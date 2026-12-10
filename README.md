@@ -23,14 +23,36 @@
 
 ## About Me
 
-I am Friederik Ferdinand, a student at Universitas Sam Ratulangi in Manado, North Sulawesi, Indonesia. I build web applications across frontend interfaces, backend services, and REST APIs, and I work on projects involving AI. Most of my day-to-day work uses TypeScript, React, Next.js, and Laravel on Arch Linux.
+I am Friederik Ferdinand, a student at Universitas Sam Ratulangi in Manado, Indonesia. I build web applications across frontend interfaces, backend services, and REST APIs, and explore practical workflows with AI automation on Arch Linux.
 
-| | |
-| :--- | :--- |
-| Location | Manado, North Sulawesi, Indonesia |
-| Education | Universitas Sam Ratulangi |
-| Focus | Web development, full stack software engineering, and AI |
-| Currently learning | AI Automation |
+```ts
+const ferdi = {
+  location:  "Manado, Indonesia",
+  education: "Universitas Sam Ratulangi",
+  focus:     "Web development, full stack engineering, AI",
+  stack:     ["TypeScript", "React", "Next.js", "Laravel"],
+  learning:  "AI Automation",
+  os:        "Arch Linux",
+  motto:     "Understand before you ship.",
+};
+```
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Frontend</strong><br />
+      <sub>TypeScript, React, and Next.js interfaces built for clear layout and fast interaction.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Backend</strong><br />
+      <sub>Laravel, Node.js, and MySQL APIs with structured data models that stay easy to maintain.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>AI &amp; Automation</strong><br />
+      <sub>Building practical AI automation workflows to cut down repetitive engineering tasks.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Featured Projects
 
