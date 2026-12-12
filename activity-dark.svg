@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-labelledby="activity-dark-title">
+  <title id="activity-dark-title">52-Week Contribution Activity for kobayashikaitoo</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="231" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <text x="32" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#8b949e">CONTRIBUTION ACTIVITY (LAST 52 WEEKS)</text>
+  <text x="844" y="38" text-anchor="end" class="mono" font-size="11" fill="#8b949e">83 contributions · Peak 31/wk</text>
+
+  
+        <line x1="56" y1="188.0" x2="844" y2="188.0" stroke="#21262d" stroke-width="1" />
+        <text x="46" y="192.0" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">0</text>
+      
+        <line x1="56" y1="127.0" x2="844" y2="127.0" stroke="#21262d" stroke-width="1" />
+        <text x="46" y="131.0" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">16</text>
+      
+        <line x1="56" y1="66.0" x2="844" y2="66.0" stroke="#21262d" stroke-width="1" />
+        <text x="46" y="70.0" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">32</text>
+      
+  
+      <path d="M 56.0 188 L 56.0 188.0 L 71.5 188.0 L 86.9 188.0 L 102.4 188.0 L 117.8 188.0 L 133.3 188.0 L 148.7 188.0 L 164.2 188.0 L 179.6 188.0 L 195.1 188.0 L 210.5 188.0 L 226.0 188.0 L 241.4 176.6 L 256.9 188.0 L 272.3 188.0 L 287.8 161.3 L 303.2 188.0 L 318.7 188.0 L 334.1 188.0 L 349.6 188.0 L 365.0 184.2 L 380.5 188.0 L 395.9 168.9 L 411.4 188.0 L 426.8 157.5 L 442.3 180.4 L 457.7 172.8 L 473.2 184.2 L 488.6 172.8 L 504.1 188.0 L 519.5 188.0 L 535.0 188.0 L 550.4 188.0 L 565.9 188.0 L 581.3 188.0 L 596.8 188.0 L 612.2 188.0 L 627.7 188.0 L 643.1 188.0 L 658.6 165.1 L 674.0 188.0 L 689.5 188.0 L 704.9 188.0 L 720.4 172.8 L 735.8 188.0 L 751.3 176.6 L 766.7 188.0 L 782.2 188.0 L 797.6 172.8 L 813.1 188.0 L 828.5 188.0 L 844.0 69.8 L 844.0 188 Z" fill="#58a6ff" fill-opacity="0.14" />
+      <polyline points="56.0,188.0 71.5,188.0 86.9,188.0 102.4,188.0 117.8,188.0 133.3,188.0 148.7,188.0 164.2,188.0 179.6,188.0 195.1,188.0 210.5,188.0 226.0,188.0 241.4,176.6 256.9,188.0 272.3,188.0 287.8,161.3 303.2,188.0 318.7,188.0 334.1,188.0 349.6,188.0 365.0,184.2 380.5,188.0 395.9,168.9 411.4,188.0 426.8,157.5 442.3,180.4 457.7,172.8 473.2,184.2 488.6,172.8 504.1,188.0 519.5,188.0 535.0,188.0 550.4,188.0 565.9,188.0 581.3,188.0 596.8,188.0 612.2,188.0 627.7,188.0 643.1,188.0 658.6,165.1 674.0,188.0 689.5,188.0 704.9,188.0 720.4,172.8 735.8,188.0 751.3,176.6 766.7,188.0 782.2,188.0 797.6,172.8 813.1,188.0 828.5,188.0 844.0,69.8" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="844.0" cy="69.8" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="2" />
+    
+  <text x="56.0" y="210" class="mono" font-size="10.5" fill="#8b949e">Dec</text><text x="102.4" y="210" class="mono" font-size="10.5" fill="#8b949e">Jan</text><text x="164.2" y="210" class="mono" font-size="10.5" fill="#8b949e">Feb</text><text x="226.0" y="210" class="mono" font-size="10.5" fill="#8b949e">Mar</text><text x="303.2" y="210" class="mono" font-size="10.5" fill="#8b949e">Apr</text><text x="365.0" y="210" class="mono" font-size="10.5" fill="#8b949e">May</text><text x="442.3" y="210" class="mono" font-size="10.5" fill="#8b949e">Jun</text><text x="504.1" y="210" class="mono" font-size="10.5" fill="#8b949e">Jul</text><text x="565.9" y="210" class="mono" font-size="10.5" fill="#8b949e">Aug</text><text x="643.1" y="210" class="mono" font-size="10.5" fill="#8b949e">Sep</text><text x="704.9" y="210" class="mono" font-size="10.5" fill="#8b949e">Oct</text><text x="766.7" y="210" class="mono" font-size="10.5" fill="#8b949e">Nov</text><text x="844.0" y="210" class="mono" font-size="10.5" fill="#8b949e">Dec</text>
+</svg>

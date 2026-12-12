@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-labelledby="stats-light-title">
+  <title id="stats-light-title">GitHub Statistics for kobayashikaitoo</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+  <defs>
+    <clipPath id="lang-bar-clip-light">
+      <rect x="492" y="66" width="356" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="209" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <path d="M 464 1 L 867.5 1 A 11.5 11.5 0 0 1 879 12.5 L 879 197.5 A 11.5 11.5 0 0 1 867.5 209 L 464 209 Z" fill="#f6f8fa" />
+  <line x1="464" y1="1" x2="464" y2="209" stroke="#d0d7de" stroke-width="1" />
+
+  <text x="32" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#59636e">GITHUB STATS</text>
+  <text x="436" y="38" text-anchor="end" class="mono" font-size="11" fill="#0969da">@kobayashikaitoo</text>
+  <line x1="32" y1="50" x2="436" y2="50" stroke="#eaeef2" stroke-width="1" />
+  
+        <text x="32" y="84" class="sans" font-size="22" font-weight="700" fill="#1f2328">110</text>
+        <text x="32" y="102" class="sans" font-size="11.5" font-weight="500" fill="#59636e">Total Commits</text>
+      
+        <text x="174" y="84" class="sans" font-size="22" font-weight="700" fill="#1f2328">3</text>
+        <text x="174" y="102" class="sans" font-size="11.5" font-weight="500" fill="#59636e">Pull Requests</text>
+      
+        <text x="316" y="84" class="sans" font-size="22" font-weight="700" fill="#1f2328">0</text>
+        <text x="316" y="102" class="sans" font-size="11.5" font-weight="500" fill="#59636e">Issues</text>
+      
+        <text x="32" y="152" class="sans" font-size="22" font-weight="700" fill="#1f2328">0</text>
+        <text x="32" y="170" class="sans" font-size="11.5" font-weight="500" fill="#59636e">Stars Earned</text>
+      
+        <text x="174" y="152" class="sans" font-size="22" font-weight="700" fill="#1f2328">12</text>
+        <text x="174" y="170" class="sans" font-size="11.5" font-weight="500" fill="#59636e">Repositories</text>
+      
+
+  <text x="492" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#59636e">TOP LANGUAGES</text>
+  <line x1="492" y1="50" x2="848" y2="50" stroke="#eaeef2" stroke-width="1" />
+  <g clip-path="url(#lang-bar-clip-light)">
+    <rect x="492.00" y="66" width="140.29" height="10" fill="#3178c6" /><rect x="632.29" y="66" width="93.18" height="10" fill="#00b4ab" /><rect x="725.47" y="66" width="76.31" height="10" fill="#4f5d95" /><rect x="801.78" y="66" width="20.66" height="10" fill="#563d7c" /><rect x="822.44" y="66" width="13.83" height="10" fill="#e34c26" /><rect x="836.26" y="66" width="11.74" height="10" fill="#3572a5" />
+  </g>
+  
+          <circle cx="497" cy="104" r="4.5" fill="#3178c6" />
+          <text x="508" y="108" class="sans" font-size="12.5" font-weight="500" fill="#24292f">TypeScript</text>
+          <text x="658" y="108" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">37.4%</text>
+        
+          <circle cx="679" cy="104" r="4.5" fill="#00b4ab" />
+          <text x="690" y="108" class="sans" font-size="12.5" font-weight="500" fill="#24292f">Dart</text>
+          <text x="840" y="108" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">24.9%</text>
+        
+          <circle cx="497" cy="134" r="4.5" fill="#4f5d95" />
+          <text x="508" y="138" class="sans" font-size="12.5" font-weight="500" fill="#24292f">PHP</text>
+          <text x="658" y="138" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">20.4%</text>
+        
+          <circle cx="679" cy="134" r="4.5" fill="#563d7c" />
+          <text x="690" y="138" class="sans" font-size="12.5" font-weight="500" fill="#24292f">CSS</text>
+          <text x="840" y="138" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">5.5%</text>
+        
+          <circle cx="497" cy="164" r="4.5" fill="#e34c26" />
+          <text x="508" y="168" class="sans" font-size="12.5" font-weight="500" fill="#24292f">HTML</text>
+          <text x="658" y="168" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">3.7%</text>
+        
+          <circle cx="679" cy="164" r="4.5" fill="#3572a5" />
+          <text x="690" y="168" class="sans" font-size="12.5" font-weight="500" fill="#24292f">Python</text>
+          <text x="840" y="168" text-anchor="end" class="mono" font-size="11.5" fill="#59636e">3.1%</text>
+        
+</svg>
