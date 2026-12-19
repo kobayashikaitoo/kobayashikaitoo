@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-labelledby="activity-light-title">
+  <title id="activity-light-title">52-Week Contribution Activity for kobayashikaitoo</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="231" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+
+  <text x="32" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#59636e">CONTRIBUTION ACTIVITY (LAST 52 WEEKS)</text>
+  <text x="844" y="38" text-anchor="end" class="mono" font-size="11" fill="#59636e">83 contributions · Peak 31/wk</text>
+
+  
+        <line x1="56" y1="188.0" x2="844" y2="188.0" stroke="#eaeef2" stroke-width="1" />
+        <text x="46" y="192.0" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">0</text>
+      
+        <line x1="56" y1="127.0" x2="844" y2="127.0" stroke="#eaeef2" stroke-width="1" />
+        <text x="46" y="131.0" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">16</text>
+      
+        <line x1="56" y1="66.0" x2="844" y2="66.0" stroke="#eaeef2" stroke-width="1" />
+        <text x="46" y="70.0" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">32</text>
+      
+  
+      <path d="M 56.0 188 L 56.0 188.0 L 71.5 188.0 L 86.9 188.0 L 102.4 188.0 L 117.8 188.0 L 133.3 188.0 L 148.7 188.0 L 164.2 188.0 L 179.6 188.0 L 195.1 188.0 L 210.5 188.0 L 226.0 176.6 L 241.4 188.0 L 256.9 188.0 L 272.3 161.3 L 287.8 188.0 L 303.2 188.0 L 318.7 188.0 L 334.1 188.0 L 349.6 184.2 L 365.0 188.0 L 380.5 168.9 L 395.9 188.0 L 411.4 157.5 L 426.8 180.4 L 442.3 172.8 L 457.7 184.2 L 473.2 172.8 L 488.6 188.0 L 504.1 188.0 L 519.5 188.0 L 535.0 188.0 L 550.4 188.0 L 565.9 188.0 L 581.3 188.0 L 596.8 188.0 L 612.2 188.0 L 627.7 188.0 L 643.1 165.1 L 658.6 188.0 L 674.0 188.0 L 689.5 188.0 L 704.9 172.8 L 720.4 188.0 L 735.8 176.6 L 751.3 188.0 L 766.7 188.0 L 782.2 172.8 L 797.6 188.0 L 813.1 188.0 L 828.5 69.8 L 844.0 188.0 L 844.0 188 Z" fill="#0969da" fill-opacity="0.14" />
+      <polyline points="56.0,188.0 71.5,188.0 86.9,188.0 102.4,188.0 117.8,188.0 133.3,188.0 148.7,188.0 164.2,188.0 179.6,188.0 195.1,188.0 210.5,188.0 226.0,176.6 241.4,188.0 256.9,188.0 272.3,161.3 287.8,188.0 303.2,188.0 318.7,188.0 334.1,188.0 349.6,184.2 365.0,188.0 380.5,168.9 395.9,188.0 411.4,157.5 426.8,180.4 442.3,172.8 457.7,184.2 473.2,172.8 488.6,188.0 504.1,188.0 519.5,188.0 535.0,188.0 550.4,188.0 565.9,188.0 581.3,188.0 596.8,188.0 612.2,188.0 627.7,188.0 643.1,165.1 658.6,188.0 674.0,188.0 689.5,188.0 704.9,172.8 720.4,188.0 735.8,176.6 751.3,188.0 766.7,188.0 782.2,172.8 797.6,188.0 813.1,188.0 828.5,69.8 844.0,188.0" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="828.5" cy="69.8" r="4" fill="#0969da" stroke="#ffffff" stroke-width="2" />
+    
+  <text x="56.0" y="210" class="mono" font-size="10.5" fill="#59636e">Dec</text><text x="148.7" y="210" class="mono" font-size="10.5" fill="#59636e">Feb</text><text x="210.5" y="210" class="mono" font-size="10.5" fill="#59636e">Mar</text><text x="287.8" y="210" class="mono" font-size="10.5" fill="#59636e">Apr</text><text x="349.6" y="210" class="mono" font-size="10.5" fill="#59636e">May</text><text x="426.8" y="210" class="mono" font-size="10.5" fill="#59636e">Jun</text><text x="488.6" y="210" class="mono" font-size="10.5" fill="#59636e">Jul</text><text x="550.4" y="210" class="mono" font-size="10.5" fill="#59636e">Aug</text><text x="627.7" y="210" class="mono" font-size="10.5" fill="#59636e">Sep</text><text x="689.5" y="210" class="mono" font-size="10.5" fill="#59636e">Oct</text><text x="751.3" y="210" class="mono" font-size="10.5" fill="#59636e">Nov</text><text x="828.5" y="210" class="mono" font-size="10.5" fill="#59636e">Dec</text>
+</svg>
